@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Studio. | Custom Mobile Apps &amp; Automation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#dce5d8",
+                      "on-primary-container": "#005523",
+                      "surface-container-low": "#151e16",
+                      "on-tertiary-fixed-variant": "#763319",
+                      "surface-dim": "#0d150e",
+                      "secondary-fixed-dim": "#c8c5ca",
+                      "background": "#0d150e",
+                      "on-primary-fixed-variant": "#005322",
+                      "error": "#ffb4ab",
+                      "on-secondary": "#303033",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-highest": "#2e372e",
+                      "outline-variant": "#3c4a3d",
+                      "tertiary-fixed": "#ffdbcf",
+                      "surface-container": "#19221a",
+                      "surface-container-high": "#242c24",
+                      "on-tertiary-container": "#78351b",
+                      "secondary": "#c8c5ca",
+                      "primary-fixed": "#66ff8e",
+                      "surface-variant": "#2e372e",
+                      "surface": "#0d150e",
+                      "error-container": "#93000a",
+                      "surface-container-lowest": "#081009",
+                      "on-primary": "#003915",
+                      "surface-tint": "#3de273",
+                      "on-secondary-fixed-variant": "#47464a",
+                      "secondary-fixed": "#e4e1e6",
+                      "inverse-surface": "#dce5d8",
+                      "on-secondary-fixed": "#1b1b1e",
+                      "primary-container": "#25d366",
+                      "inverse-on-surface": "#2a332a",
+                      "secondary-container": "#47464a",
+                      "inverse-primary": "#006d2f",
+                      "primary-fixed-dim": "#3de273",
+                      "on-error": "#690005",
+                      "tertiary": "#ffc7b4",
+                      "on-tertiary-fixed": "#380d00",
+                      "on-tertiary": "#581d05",
+                      "outline": "#869584",
+                      "on-background": "#dce5d8",
+                      "on-secondary-container": "#b6b4b8",
+                      "tertiary-container": "#ffa07e",
+                      "surface-bright": "#333b33",
+                      "tertiary-fixed-dim": "#ffb59b",
+                      "on-surface-variant": "#bbcbb9",
+                      "primary": "#4ff07f",
+                      "on-primary-fixed": "#002109"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "40px",
+                      "unit": "4px",
+                      "section-gap": "120px",
+                      "container-max": "1280px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "30px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.03em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.04em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #09090B;
+            color: #FAFAFA;
+        }
+        
+        /* Custom base colors to override tailwind defaults when necessary for this specific ultra-dark theme request */
+        .bg-studio-dark { background-color: #09090B; }
+        .bg-studio-surface { background-color: #18181B; }
+        .border-studio-stroke { border-color: #27272A; }
+        .text-studio-light { color: #FAFAFA; }
+        .text-studio-muted { color: #A1A1AA; }
+        
+        .cta-glow {
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.15);
+        }
+        
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Tech grid background pattern */
+        .bg-tech-grid {
+            background-image: 
+                linear-gradient(to right, rgba(39, 39, 42, 0.1) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(39, 39, 42, 0.1) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+      </style>
+</head>
+<body class="font-body-md text-body-md antialiased bg-studio-dark text-studio-light selection:bg-primary-container selection:text-background min-h-screen flex flex-col">
+<!-- Navigation (TopNavBar JSON) -->
+<header class="bg-background/80 dark:bg-background/80 font-label-md text-label-md docked full-width top-0 sticky border-b border-outline-variant dark:border-outline-variant backdrop-blur-md flat no shadows z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-on-surface dark:text-on-surface tracking-tighter">
+                Studio.
+            </div>
+<a class="hidden md:inline-flex items-center justify-center px-6 py-3 bg-primary-container text-background font-label-md text-label-md font-bold uppercase rounded-DEFAULT border border-primary-container hover:bg-studio-dark hover:text-primary-container transition-colors duration-300 cta-glow group" href="#contact">
+                Chat on WhatsApp
+                <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform" data-icon="arrow_forward" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</a>
+<!-- Mobile CTA (Icon only) -->
+<a class="md:hidden flex items-center justify-center w-10 h-10 bg-primary-container text-background rounded-DEFAULT cta-glow" href="#contact">
+<span class="material-symbols-outlined" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col items-center justify-center text-center min-h-[921px] bg-tech-grid">
+<div class="inline-flex items-center gap-2 px-3 py-1 mb-8 rounded-DEFAULT border border-studio-stroke bg-studio-surface text-studio-muted font-label-sm text-label-sm fade-in-up uppercase tracking-widest">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+                Now accepting Q4 projects
+            </div>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg font-extrabold max-w-4xl tracking-tighter mb-6 fade-in-up text-balance leading-tight" style="transition-delay: 100ms;">
+                Custom Mobile Apps That Launch Ideas and Automate Businesses.
+            </h1>
+<p class="font-body-lg text-body-lg text-studio-muted max-w-2xl mb-12 fade-in-up text-balance" style="transition-delay: 200ms;">
+                We build high-performance MERN &amp; React Native solutions for visionary founders launching MVPs and established businesses demanding internal automation.
+            </p>
+<div class="flex flex-col items-center gap-4 fade-in-up" style="transition-delay: 300ms;">
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary-container text-background font-label-md text-label-md font-bold uppercase rounded-DEFAULT border border-primary-container hover:bg-studio-dark hover:text-primary-container transition-colors duration-300 cta-glow text-lg w-full md:w-auto group" href="#contact">
+                    Book Your Free Project Scoping Session
+                    <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform" data-icon="rocket_launch" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</a>
+<p class="font-label-sm text-label-sm text-studio-muted flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+                    Direct access to the technical founder via WhatsApp. No commitment required.
+                </p>
+</div>
+<!-- Abstract decorative element indicating scroll -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-studio-muted animate-bounce fade-in-up" style="transition-delay: 500ms;">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-[10px]">Scroll to explore</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-studio-muted to-transparent"></div>
+</div>
+</section>
+<!-- "Who We Help" Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-studio-stroke">
+<div class="mb-16 fade-in-up">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold tracking-tight mb-4">Built for Your Exact Stage</h2>
+<p class="font-body-lg text-body-lg text-studio-muted max-w-xl">Whether you're starting from scratch or scaling operations, our architecture adapts to your immediate needs.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Column 1 -->
+<div class="bg-studio-surface border border-studio-stroke p-8 md:p-12 rounded-lg hover:border-studio-muted transition-colors duration-300 group fade-in-up">
+<div class="w-12 h-12 bg-studio-dark border border-studio-stroke rounded-DEFAULT flex items-center justify-center mb-6 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-studio-light group-hover:text-primary-container transition-colors" data-icon="lightbulb" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-semibold mb-4">The Visionary Founder</h3>
+<p class="font-body-md text-body-md text-studio-muted mb-6">
+                        You have a groundbreaking idea but lack the technical execution. We translate your vision into a robust MVP, focusing on core features to get you to market and validate quickly without technical jargon.
+                    </p>
+<ul class="space-y-3 font-label-md text-label-md text-studio-light">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Rapid MVP Development</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Investor-Ready Architecture</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Scalable Tech Stack (MERN/React Native)</li>
+</ul>
+</div>
+<!-- Column 2 -->
+<div class="bg-studio-surface border border-studio-stroke p-8 md:p-12 rounded-lg hover:border-studio-muted transition-colors duration-300 group fade-in-up" style="transition-delay: 100ms;">
+<div class="w-12 h-12 bg-studio-dark border border-studio-stroke rounded-DEFAULT flex items-center justify-center mb-6 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-studio-light group-hover:text-primary-container transition-colors" data-icon="domain" style="font-variation-settings: 'FILL' 1;">domain</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-semibold mb-4">The Established Business</h3>
+<p class="font-body-md text-body-md text-studio-muted mb-6">
+                        Your current systems are bottlenecking growth. We build bespoke internal tools and automate workflows that integrate seamlessly with your existing infrastructure, focusing on immediate ROI.
+                    </p>
+<ul class="space-y-3 font-label-md text-label-md text-studio-light">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Workflow Automation</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Custom Internal Dashboards</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Legacy System Integration</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-studio-stroke">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 fade-in-up">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold tracking-tight mb-4">Software That Delivers Results</h2>
+<p class="font-body-lg text-body-lg text-studio-muted max-w-xl">Technical execution that drives measurable business outcomes.</p>
+</div>
+<a class="inline-flex items-center justify-center px-6 py-3 bg-transparent text-studio-light font-label-md text-label-md border border-studio-stroke hover:border-studio-light transition-colors duration-300 rounded-DEFAULT whitespace-nowrap" href="#">
+                    View Full Technical Stack
+                </a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Project 1 -->
+<div class="group cursor-pointer fade-in-up">
+<div class="relative w-full aspect-[4/3] bg-studio-surface border border-studio-stroke rounded-lg mb-6 overflow-hidden">
+<!-- Abstract placeholder for project image -->
+<div class="absolute inset-0 bg-gradient-to-br from-[#18181B] to-[#27272A] group-hover:scale-105 transition-transform duration-700 ease-out flex items-center justify-center">
+<div class="bg-cover bg-center w-full h-full opacity-60 mix-blend-overlay" data-alt="A sleek, dark-mode B2B SaaS dashboard interface displayed on a modern laptop monitor. The UI features complex data visualizations, neon green and subtle blue charts against a deep black background. The setting is a minimalist, high-end tech office with soft, cool ambient lighting. The aesthetic is highly professional, data-dense, and brutalist." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBdkkbi-Mc3Qo_R59i_jy2TS46ajkgZ4qr87CLpgF2FsNHCLjZg3KxxPyjgqvmq-v1BN6XzNZ0937VSFbY7uSqY4a7y3lW2nSuhq8f6ZvxoL5CYE3B0KbSQ4YLSxIWS4IRkxa76AZnfiZznL2urT99s-WrKnjfN4shV7BzfGkeBlFicLfbi-wHL93473ofrWiAgkFSHdvMt3RnpSdqZeXhPh8AAD00ETE-_HpVSw8dSO4oK-6MCTlKvMtUNcBVMqaHhru-FA_WvA4Q')"></div>
+<span class="material-symbols-outlined text-6xl text-studio-stroke absolute opacity-20" data-icon="dashboard">dashboard</span>
+</div>
+</div>
+<div class="flex justify-between items-start gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md font-semibold mb-2 group-hover:text-primary-container transition-colors">B2B SaaS Analytics Platform</h3>
+<p class="font-body-md text-body-md text-studio-muted">Enterprise data visualization capable of processing 100k+ daily impressions with zero latency.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-studio-surface border border-studio-stroke text-studio-muted font-label-sm text-label-sm rounded-DEFAULT whitespace-nowrap">React</span>
+<span class="px-2 py-1 bg-studio-surface border border-studio-stroke text-studio-muted font-label-sm text-label-sm rounded-DEFAULT whitespace-nowrap">Node.js</span>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group cursor-pointer fade-in-up" style="transition-delay: 100ms;">
+<div class="relative w-full aspect-[4/3] bg-studio-surface border border-studio-stroke rounded-lg mb-6 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-[#18181B] to-[#27272A] group-hover:scale-105 transition-transform duration-700 ease-out flex items-center justify-center">
+<div class="bg-cover bg-center w-full h-full opacity-60 mix-blend-overlay" data-alt="Two sleek mobile phones floating in a dark, infinite studio space, displaying a minimalist e-commerce application interface. The UI is ultra-clean with sharp edges, utilizing deep blacks and crisp white text. The lighting is dramatic, with subtle edge highlights outlining the devices. The overall mood is premium, fast, and highly technical." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDH0qsAScvr_tLfu0GcXrbGgnCDKdGGVb-kdFfP7PItBqBIa3C2bRWQuSZnafAzC5OgVLur3bNwbjylCMoaI6BYgVYfCdlMryjDgMLgaLye8VU9yyTOd86eysEcRRJIaL2mBnF0oSep2gq3DOgGTDyCge5DALYrUgkTh2BqQKIYuYvsXeOvSxOrN_2OA-KevIV-cFRIVO-7kotVvH47YBfohpPhum_yX-NHN8x-Uqxj3rYPqQpIBOKPrinRb833x-CIkJJCNYQ36oo')"></div>
+<span class="material-symbols-outlined text-6xl text-studio-stroke absolute opacity-20" data-icon="shopping_cart">shopping_cart</span>
+</div>
+</div>
+<div class="flex justify-between items-start gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md font-semibold mb-2 group-hover:text-primary-container transition-colors">Cart Together</h3>
+<p class="font-body-md text-body-md text-studio-muted">Consumer mobile application featuring real-time state synchronization and a frictionless checkout UI.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-studio-surface border border-studio-stroke text-studio-muted font-label-sm text-label-sm rounded-DEFAULT whitespace-nowrap">React Native</span>
+<span class="px-2 py-1 bg-studio-surface border border-studio-stroke text-studio-muted font-label-sm text-label-sm rounded-DEFAULT whitespace-nowrap">Socket.io</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-studio-stroke">
+<div class="text-center mb-16 fade-in-up">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold tracking-tight mb-4">A Transparent Path to Launch</h2>
+<p class="font-body-lg text-body-lg text-studio-muted max-w-2xl mx-auto">No black boxes. No endless scoping phases. Just precise engineering and clear communication.</p>
+</div>
+<div class="relative">
+<!-- Connecting line for desktop -->
+<div class="hidden md:block absolute top-6 left-[10%] right-[10%] h-[1px] bg-studio-stroke z-0"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-6 relative z-10">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center fade-in-up">
+<div class="w-12 h-12 rounded-full bg-studio-dark border-2 border-primary-container text-primary-container font-headline-md flex items-center justify-center mb-6 shadow-[0_0_15px_rgba(37,211,102,0.2)]">1</div>
+<h3 class="font-headline-md text-headline-md font-semibold mb-3">Free Scoping Session</h3>
+<p class="font-body-md text-body-md text-studio-muted max-w-xs">We map out your MVP requirements, identify technical risks, and define a hard timeline via a quick WhatsApp chat.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center fade-in-up" style="transition-delay: 100ms;">
+<div class="w-12 h-12 rounded-full bg-studio-dark border border-studio-stroke text-studio-light font-headline-md flex items-center justify-center mb-6">2</div>
+<h3 class="font-headline-md text-headline-md font-semibold mb-3">Design &amp; Development</h3>
+<p class="font-body-md text-body-md text-studio-muted max-w-xs">Weekly sprints with transparent progress. You see the build coming together in real-time on a staging environment.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center fade-in-up" style="transition-delay: 200ms;">
+<div class="w-12 h-12 rounded-full bg-studio-dark border border-studio-stroke text-studio-light font-headline-md flex items-center justify-center mb-6">3</div>
+<h3 class="font-headline-md text-headline-md font-semibold mb-3">Launch &amp; Handover</h3>
+<p class="font-body-md text-body-md text-studio-muted max-w-xs">Flawless deployment to production. You receive full codebase ownership and post-launch technical documentation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Conversion Engine Box -->
+<section class="py-16 px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto mb-section-gap fade-in-up">
+<div class="bg-studio-surface border border-studio-stroke p-8 md:p-16 rounded-xl relative overflow-hidden">
+<!-- decorative background element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container opacity-[0.03] rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+<div class="relative z-10 flex flex-col md:flex-row gap-12 items-center">
+<div class="md:w-1/2">
+<h2 class="font-headline-md text-headline-lg-mobile md:text-headline-md font-bold tracking-tight mb-4 text-balance">Limited Bandwidth. Maximum Quality.</h2>
+<p class="font-body-md text-body-md text-studio-muted mb-8">We restrict our intake to ensure exceptional technical standards and founder-level attention to every codebase.</p>
+</div>
+<div class="md:w-1/2 w-full space-y-6">
+<div class="flex items-start gap-4">
+<div class="mt-1">
+<span class="material-symbols-outlined text-primary-container" data-icon=" hourglass_empty">hourglass_empty</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold mb-1 uppercase tracking-wider text-studio-light">Strict Scarcity</h4>
+<p class="font-body-md text-body-md text-studio-muted text-sm">Capped at 2 new projects per month.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="mt-1">
+<span class="material-symbols-outlined text-primary-container" data-icon="bolt">bolt</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold mb-1 uppercase tracking-wider text-studio-light">Immediate Action</h4>
+<p class="font-body-md text-body-md text-studio-muted text-sm">Currently reviewing applications for next month's sprint.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="mt-1">
+<span class="material-symbols-outlined text-primary-container" data-icon="verified">verified</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold mb-1 uppercase tracking-wider text-studio-light">The Studio Guarantee</h4>
+<p class="font-body-md text-body-md text-studio-muted text-sm">30-Day Flawless Launch protocol for all MVPs.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Anchor CTA Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-studio-surface border-t border-b border-studio-stroke text-center relative overflow-hidden" id="contact">
+<!-- abstract background pattern -->
+<div class="absolute inset-0 bg-tech-grid opacity-50"></div>
+<div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center fade-in-up">
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg font-extrabold tracking-tighter mb-6 text-balance">Ready to see what your app will cost?</h2>
+<p class="font-body-lg text-body-lg text-studio-muted max-w-xl mb-12">Skip endless email chains and ambiguous agency quotes. Map out your MVP directly with the technical architect.</p>
+<a class="inline-flex items-center justify-center px-10 py-5 bg-primary-container text-background font-label-md text-label-md font-bold uppercase rounded-DEFAULT border border-primary-container hover:bg-studio-dark hover:text-primary-container transition-colors duration-300 cta-glow text-xl w-full md:w-auto group" href="#">
+                    Get an Estimate on WhatsApp
+                    <span class="material-symbols-outlined ml-3 group-hover:translate-x-1 transition-transform" data-icon="send" style="font-variation-settings: 'FILL' 1;">send</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer (Footer JSON) -->
+<footer class="bg-surface dark:bg-surface border-t border-outline-variant dark:border-outline-variant font-label-sm text-label-sm full-width flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center w-full py-gutter px-margin-desktop max-w-container-max mx-auto gap-unit">
+<div class="font-headline-md text-headline-md font-bold text-on-surface dark:text-on-surface mb-4 md:mb-0 tracking-tighter">
+                Studio.
+            </div>
+<nav class="flex flex-wrap justify-center gap-6 mb-4 md:mb-0">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors" href="#">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors" href="#">Portfolio</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors" href="#">Process</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors" href="#">Contact</a>
+</nav>
+<div class="text-on-surface-variant dark:text-on-surface-variant opacity-60">
+                © 2024 Studio. All rights reserved.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple Intersection Observer for fade-in animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        // Optional: stop observing once animated
+                        // observer.unobserve(entry.target); 
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in-up').forEach((elem) => {
+                observer.observe(elem);
+            });
+        });
+    </script>
+</body></html>

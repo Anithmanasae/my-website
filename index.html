@@ -1683,7 +1683,7 @@
       z-index: 0;
     }
 
-    .offer-card > *:not(.offer-glow) {
+    .offer-card>*:not(.offer-glow) {
       position: relative;
       z-index: 1;
     }
@@ -1733,7 +1733,7 @@
       margin-bottom: 12px;
       transition: color 0.3s ease;
     }
-    
+
     .offer-card:hover h3 {
       color: var(--accent);
     }
@@ -1755,6 +1755,25 @@
       margin: 0 auto;
     }
   </style>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1547338533449042');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1547338533449042&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 
 <body>
@@ -1763,7 +1782,8 @@
   <nav class="topnav">
     <div class="container nav-inner">
       <a href="#" class="nav-logo">App Studio<span class="nav-dot">.</span></a>
-      <a href="https://wa.me/916379684024?text=hello%20can%20i%20get%20more%20info%20on%20this" target="_blank" rel="noopener noreferrer" class="btn-primary"
+      <a href="https://wa.me/916379684024?text=hello%20can%20i%20get%20more%20info%20on%20this" target="_blank"
+        rel="noopener noreferrer" class="btn-primary"
         style="padding: 10px 20px; font-size: 12px; animation: none; box-shadow: 0 0 20px var(--accent-glow);">
         <span class="nav-cta-text">Chat on WhatsApp</span>
         <span class="material-symbols-outlined icon nav-cta-icon"
@@ -1798,7 +1818,8 @@
         </p>
 
         <div class="hero-cta-group" data-reveal="fade-up" data-delay="450">
-          <a href="https://wa.me/916379684024?text=hello%20can%20i%20get%20more%20info%20on%20this" target="_blank" rel="noopener noreferrer" class="btn-primary" style="font-size: 14px; padding: 16px 36px;">
+          <a href="https://wa.me/916379684024?text=hello%20can%20i%20get%20more%20info%20on%20this" target="_blank"
+            rel="noopener noreferrer" class="btn-primary" style="font-size: 14px; padding: 16px 36px;">
             DISCUSS YOUR APP IDEA ON WHATSAPP
             <span class="material-symbols-outlined icon" style="font-variation-settings:'FILL' 1;">arrow_forward</span>
           </a>
@@ -1956,7 +1977,8 @@
             <div class="project-meta">
               <div>
                 <h3 class="font-h3">Prompt Bundle</h3>
-                <p class="font-body">A curated marketplace for high-quality AI prompts — designed for creators, marketers, and developers who want to ship faster.</p>
+                <p class="font-body">A curated marketplace for high-quality AI prompts — designed for creators,
+                  marketers, and developers who want to ship faster.</p>
               </div>
               <div class="project-tags">
                 <span class="tag">Next.js</span>
@@ -2243,55 +2265,58 @@
     <!-- ─── OUR OFFER ─── -->
     <section class="section-border offer-section">
       <div class="container">
-        <div class="section-header" style="text-align: center; max-width: 640px; margin-left: auto; margin-right: auto;">
+        <div class="section-header"
+          style="text-align: center; max-width: 640px; margin-left: auto; margin-right: auto;">
           <div class="section-eyebrow font-label" data-reveal="fade-down">Our Guarantee</div>
-          <h2 class="font-h2" data-reveal="blur-in" data-delay="100" style="margin-bottom: 16px;">The Unbeatable Offer.</h2>
-          <p class="font-body-lg text-muted" data-reveal="fade-up" data-delay="200">Everything you need to launch, scale, and succeed. No surprises.</p>
+          <h2 class="font-h2" data-reveal="blur-in" data-delay="100" style="margin-bottom: 16px;">The Unbeatable Offer.
+          </h2>
+          <p class="font-body-lg text-muted" data-reveal="fade-up" data-delay="200">Everything you need to launch,
+            scale, and succeed. No surprises.</p>
         </div>
 
         <div class="offer-grid">
           <!-- Card 1 -->
           <div class="offer-card" data-reveal="fade-up" data-delay="100">
-             <div class="offer-icon"><span class="material-symbols-outlined">payments</span></div>
-             <h3>Affordable Pricing</h3>
-             <p>Premium engineering without the bloated agency price tag.</p>
+            <div class="offer-icon"><span class="material-symbols-outlined">payments</span></div>
+            <h3>Affordable Pricing</h3>
+            <p>Premium engineering without the bloated agency price tag.</p>
           </div>
           <!-- Card 2 -->
           <div class="offer-card" data-reveal="fade-up" data-delay="150">
-             <div class="offer-icon"><span class="material-symbols-outlined">flag</span></div>
-             <h3>Pay on Milestone</h3>
-             <p>You only pay when we deliver. Complete transparency at every step.</p>
+            <div class="offer-icon"><span class="material-symbols-outlined">flag</span></div>
+            <h3>Pay on Milestone</h3>
+            <p>You only pay when we deliver. Complete transparency at every step.</p>
           </div>
           <!-- Card 3 -->
           <div class="offer-card" data-reveal="fade-up" data-delay="200">
-             <div class="offer-icon"><span class="material-symbols-outlined">visibility_off</span></div>
-             <h3>No Hidden Fees</h3>
-             <p>What we quote is what you pay. No unexpected charges ever.</p>
+            <div class="offer-icon"><span class="material-symbols-outlined">visibility_off</span></div>
+            <h3>No Hidden Fees</h3>
+            <p>What we quote is what you pay. No unexpected charges ever.</p>
           </div>
           <!-- Card 4 (Featured) -->
           <div class="offer-card offer-card-featured" data-reveal="scale-up" data-delay="250">
-             <div class="offer-glow"></div>
-             <div class="offer-icon"><span class="material-symbols-outlined">rocket_launch</span></div>
-             <h3>MVP in 7 Days</h3>
-             <p>From concept to a working prototype on your phone in just one week.</p>
+            <div class="offer-glow"></div>
+            <div class="offer-icon"><span class="material-symbols-outlined">rocket_launch</span></div>
+            <h3>MVP in 7 Days</h3>
+            <p>From concept to a working prototype on your phone in just one week.</p>
           </div>
           <!-- Card 5 -->
           <div class="offer-card" data-reveal="fade-up" data-delay="300">
-             <div class="offer-icon"><span class="material-symbols-outlined">money_off</span></div>
-             <h3>No Monthly Maintenance</h3>
-             <p>We build robust systems that run on their own without endless retainer fees.</p>
+            <div class="offer-icon"><span class="material-symbols-outlined">money_off</span></div>
+            <h3>No Monthly Maintenance</h3>
+            <p>We build robust systems that run on their own without endless retainer fees.</p>
           </div>
           <!-- Card 6 -->
           <div class="offer-card" data-reveal="fade-up" data-delay="350">
-             <div class="offer-icon"><span class="material-symbols-outlined">campaign</span></div>
-             <h3>Free Marketing Consultation</h3>
-             <p>Strategic advice on how to launch and acquire your first users.</p>
+            <div class="offer-icon"><span class="material-symbols-outlined">campaign</span></div>
+            <h3>Free Marketing Consultation</h3>
+            <p>Strategic advice on how to launch and acquire your first users.</p>
           </div>
           <!-- Card 7 -->
           <div class="offer-card" data-reveal="fade-up" data-delay="400">
-             <div class="offer-icon"><span class="material-symbols-outlined">support_agent</span></div>
-             <h3>2 Months Free Support</h3>
-             <p>Total peace of mind post-launch. We've got your back for 60 days.</p>
+            <div class="offer-icon"><span class="material-symbols-outlined">support_agent</span></div>
+            <h3>2 Months Free Support</h3>
+            <p>Total peace of mind post-launch. We've got your back for 60 days.</p>
           </div>
         </div>
       </div>
@@ -2302,9 +2327,11 @@
       <div class="cta-glow-orb"></div>
       <div class="container cta-content">
         <h2 class="font-display" data-reveal="fade-up" data-delay="100">Ready to build<br>something great?</h2>
-        <p class="cta-sub" data-reveal="fade-up" data-delay="250">Skip the endless sales calls and friction. Message the founder directly and let's define your technical strategy today.</p>
+        <p class="cta-sub" data-reveal="fade-up" data-delay="250">Skip the endless sales calls and friction. Message the
+          founder directly and let's define your technical strategy today.</p>
         <div data-reveal="scale-up" data-delay="400">
-          <a href="https://wa.me/916379684024?text=hello%20can%20i%20get%20more%20info%20on%20this" target="_blank" rel="noopener noreferrer" class="btn-primary" style="font-size: 14px; padding: 18px 40px;">
+          <a href="https://wa.me/916379684024?text=hello%20can%20i%20get%20more%20info%20on%20this" target="_blank"
+            rel="noopener noreferrer" class="btn-primary" style="font-size: 14px; padding: 18px 40px;">
             START YOUR PROJECT ON WHATSAPP
             <span class="material-symbols-outlined icon" style="font-variation-settings:'FILL' 1;">forum</span>
           </a>
